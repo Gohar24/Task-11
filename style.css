@@ -1,0 +1,182 @@
+/* Google Font */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #689394;
+    color: #333;
+}
+
+/* Header Section */
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-color: #041a1b;
+    color: #f0fff5;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #f0fff5;
+}
+
+/* Cards Section */
+#price {
+    padding: 2rem 1rem;
+}
+
+.cards {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Flexbox Layout */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+/* Individual Card */
+.price-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 280px;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+.price-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Plan Name */
+.price-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Price Text */
+.price-card p {
+    font-size: 1.2rem;
+    margin: 1rem 0;
+}
+
+/* Icon */
+.price-card i {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    background-color: #007bff;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+/* 🔥 Highlight "Starter Plan" (Most Popular) */
+.price-card:nth-child(3) {
+    border: 2px solid #ff6b00;
+    background-color: #fff7f0;
+}
+
+.price-card:nth-child(3) h3,
+.price-card:nth-child(3) i {
+    color: #ff6b00;
+}
+
+/* 💸 Highlight "Premium Plan" (Best Value) */
+.price-card:nth-child(4) {
+    border: 2px solid green;
+    background-color: #f0fff5;
+}
+
+.price-card:nth-child(4) h3,
+.price-card:nth-child(4) i {
+    color: green;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+    .price-card {
+        max-width: 45%;
+    }
+}
+
+@media (max-width: 480px) {
+    .price-card {
+        max-width: 100%;
+    }
+}
+
+.toggle-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  top: 0; left: 0;
+  right: 0; bottom: 0;
+  background-color: #ccc;
+  border-radius: 24px;
+  transition: 0.4s;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:checked + .slider::before {
+  transform: translateX(26px);
+}
